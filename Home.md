@@ -33,20 +33,22 @@ User uploads a war story → View sends data → Controller validates → Model 
 ---
 
 ## Project Structure
+
+```
 Soul of Bangladesh/
 ├── app/
-│   ├── controllers/
-│   ├── models/
-│   └── views/
+│   ├── controllers/   (handles application logic)
+│   ├── models/        (database operations)
+│   └── views/         (UI display files)
 ├── public/
-│   ├── assets/
-│   └── index.php
+│   ├── assets/        (CSS, images, icons)
+│   └── index.php      (entry point)
 ├── config/
-│   └── database.php
+│   └── database.php   (database connection settings)
 ├── routes/
 └── README.md
+```
 
----
 
 ## Why MVC Was Chosen
 
