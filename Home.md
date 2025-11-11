@@ -17,6 +17,7 @@ MVC is an architectural design pattern that divides the application into three i
 | Controller | Works as the bridge between Model and View, handles user requests and system responses |
 
 This layered structure ensures organized code and supports future expansion.
+<img width="647" height="377" alt="image" src="https://github.com/user-attachments/assets/72679290-c733-4b7e-88ba-3ca072be1e7e" />
 
 ---
 
@@ -26,6 +27,8 @@ This layered structure ensures organized code and supports future expansion.
 3. The Controller processes logic and communicates with the Model if data is required.
 4. The Model fetches or stores data in the MySQL database.
 5. The Controller sends the output back to the View for display.
+
+![alt](url)
 
 **Example:**  
 User uploads a war story → View sends data → Controller validates → Model inserts into database → Controller returns success → View updates UI.
