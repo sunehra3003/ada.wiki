@@ -58,23 +58,26 @@ Soul of Bangladesh/
 ## Why MVC Was Chosen
 
 ### 1. Clean Separation of Logic
-UI code is not mixed with backend logic or database queries, ensuring structured and maintainable code.
+No mixing of UI code with database or processing logic. Makes code neat and pro-level
 
 ### 2. Scalability
-New modules such as language learning, seasonal content, voting features, or chatbot integration can be added without affecting existing functionalities.
+New features like language learning, seasonal modules, voting, or chatbot integration can be
+added without breaking existing code.
 
 ### 3. Easy Maintenance
-Debugging is simpler because each part (UI, logic, database) is isolated within its own layer.
+Bugs are easier to track because each part (UI, logic, DB) is isolated.
 
 ### 4. Reusability
-Models, controllers, and UI components can be reused across different parts of the platform.
+Components like database queries, controllers, and UI templates can be reused across multiple
+sections of the website.
 
 ### 5. Faster Collaboration
-Multiple developers can work simultaneously on Views, Controllers, and Models without conflict.
+Since code is modular, multiple developers can work simultaneously on different parts—UI,
+logic, and database—without conflicts.
 
 ### 6. Better Performance and Security
-Inputs are processed and validated in controllers and models, reducing risks such as SQL injection and logic flaws.
-
+User inputs are handled in controllers, sanitized in models, and only safe outputs reach the
+views, reducing security risks like SQL injection and logic loopholes.
 ---
 
 ## How MVC Benefits “Soul of Bangladesh”
