@@ -34,20 +34,17 @@ User uploads a war story → View sends data → Controller validates → Model 
 
 ## Project Structure
 Soul of Bangladesh/
-│── app/
-│ ├── controllers/ (handles application logic)
-│ ├── models/ (database operations)
-│ ├── views/ (UI display files)
-│
-│── public/
-│ ├── assets/ (CSS, images, icons)
-│ └── index.php (entry point)
-│
-│── config/
-│ └── database.php (database connection settings)
-│
-│── routes/
-│── README.md
+├── app/
+│   ├── controllers/
+│   ├── models/
+│   └── views/
+├── public/
+│   ├── assets/
+│   └── index.php
+├── config/
+│   └── database.php
+├── routes/
+└── README.md
 
 ---
 
