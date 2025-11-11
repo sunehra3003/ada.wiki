@@ -1,3 +1,6 @@
+
+<img width="738" height="416" alt="image" src="https://github.com/user-attachments/assets/f1e8d637-44f3-4376-b4d4-9e42d34dfa7d" />
+
 # Architectural Design Pattern – Soul of Bangladesh
 
 ## Introduction
