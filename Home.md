@@ -1,9 +1,11 @@
 # Architectural Design Pattern – Soul of Bangladesh
 
 ## Introduction
-“Soul of Bangladesh” is a cultural web platform designed to represent the core identity of Bangladesh through history, heritage, seasons, festivals, food, languages, and user-generated stories.
-
-To ensure scalability, maintainability, and clean separation of concerns, the system architecture follows the MVC (Model–View–Controller) design pattern.
+“Soul of Bangladesh” is a cultural web platform designed to represent the core identity of
+Bangladesh through history, heritage, seasons, festivals, food, languages, and user-generated
+stories.
+To ensure scalability, maintainability, and clean separation of concerns, the system architecture
+follows the MVC (Model–View–Controller) design pattern.
 
 ---
 
@@ -22,11 +24,12 @@ This layered structure ensures organized code and supports future expansion.
 ---
 
 ## MVC Workflow in “Soul of Bangladesh”
-1. The user interacts with the View (interface).
-2. The request is forwarded to the Controller.
+1. A user interacts with the UI (View) — like submitting a story or browsing heritage pages.
+2. The request is sent to a Controller.
 3. The Controller processes logic and communicates with the Model if data is required.
-4. The Model fetches or stores data in the MySQL database.
-5. The Controller sends the output back to the View for display.
+4. The Model fetches/stores data from/to MySQL.
+5. The Controller returns the processed result back to View for display.
+
 
 <img width="647" height="377" alt="image" src="https://github.com/user-attachments/assets/f3938d0e-6adb-4f63-8cfe-0f54b7490a95" />
 
