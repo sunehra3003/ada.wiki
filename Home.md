@@ -28,7 +28,7 @@ This layered structure ensures organized code and supports future expansion.
 4. The Model fetches or stores data in the MySQL database.
 5. The Controller sends the output back to the View for display.
 
-![alt](url)
+
 
 **Example:**  
 User uploads a war story → View sends data → Controller validates → Model inserts into database → Controller returns success → View updates UI.
