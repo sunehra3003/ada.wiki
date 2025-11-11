@@ -76,7 +76,6 @@ Since code is modular, multiple developers can work simultaneously on different 
 logic, and database—without conflicts.
 
 ### 6. Better Performance and Security
-
 User inputs are handled in controllers, sanitized in models, and only safe outputs reach the
 views, reducing security risks like SQL injection and logic loopholes.
 ---
